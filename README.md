@@ -500,7 +500,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning`  · `Healthcare AI` 
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning`  · `Healthcare AI` · `Predictive Modeling`
 
 ---
 # 📁 Recommended GitHub structure
