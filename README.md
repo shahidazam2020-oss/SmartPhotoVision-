@@ -500,7 +500,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`
+`Artificial Intelligence` · `Machine Learning` 
 
 ---
 # 📁 Recommended GitHub structure
